@@ -1,0 +1,110 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url("assets/BG-New-4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 50px;
+  max-width: 850px;
+  width: 75%;
+  margin: auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.container img {
+  max-width: 120px;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #082943;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 10px;
+  color: #333;
+}
+
+input[type="file"],
+input[type="text"],
+select {
+  color: #000;
+  background-color: rgba(255, 255, 255, 0.85);
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.radio-group {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.radio-group label {
+  margin-right: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #082943;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #0f3c5d;
+}
+
+.save-btn {
+  background: #2e7d32;
+}
+
+.save-btn:hover {
+  background: #1e5e22;
+}
+
+#result,
+#outputPath {
+  margin-top: 20px;
+  padding: 10px;
+  background: #f2f2f2;
+  color: #111;
+  white-space: pre-wrap;
+  border-radius: 6px;
+  font-size: 15px;
+  word-break: break-word;
+}

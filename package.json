@@ -1,0 +1,22 @@
+{
+  "name": "textsummarizer",
+  "version": "1.0.0",
+  "description": "Electron-based Text Summarizer Tool",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . TextSummarizer --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/logo.jpg --win32metadata.CompanyName=Vinayak"
+  },
+  "author": "Vinayak",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^8.3.0",
+    "electron": "^28.2.3",
+    "mammoth": "^1.4.2",
+    "pdf-parse": "^1.1.1",
+    "pdfkit": "^0.13.0"
+  },
+  "devDependencies": {
+    "electron-packager": "^17.1.2"
+  }
+}

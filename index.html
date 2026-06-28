@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text Summarizer Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Text Summarizer</h2>
+    <div style="text-align: center;">
+      <img src="assets/logo.jpg" alt="BEL Logo">
+    </div>
+
+    <label>Input File:</label>
+    <input type="file" name="inputFile" id="inputFile" required />
+    <p id="fileStatus"></p>
+
+    <label>Precision / Accuracy of Summary:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="precision" value="low" checked> Low</label>
+      <label><input type="radio" name="precision" value="medium"> Medium</label>
+      <label><input type="radio" name="precision" value="high"> High</label>
+    </div>
+
+    <label>Mode:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="mode" value="online" checked> Online</label>
+      <label><input type="radio" name="mode" value="offline"> Offline</label>
+    </div>
+
+    <label>Model Name:</label>
+    <select name="model">
+      <option value="bart">Bart (default)</option>
+      <option value="gpt">GPT</option>
+      <option value="huggingface">Hugging Face</option>
+    </select>
+
+    <button type="button" id="summarizeBtn">Summarize</button>
+
+    <label>Output File:</label>
+    <input type="text" id="outputPath" readonly value="C:\\Output\\filename_summary.txt" />
+
+    <button class="save-btn" id="saveBtn">Save As</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
