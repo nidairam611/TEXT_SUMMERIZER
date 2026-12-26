@@ -180,7 +180,7 @@ The packaged application will be generated in the `dist` directory.
 
 ## Author
 
-**Vinayak Manjunath Gouda**
+**Nida Iram**
 
 B.Tech Computer Science and Engineering
 Presidency University, Bengaluru

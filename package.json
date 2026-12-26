@@ -7,7 +7,7 @@
     "start": "electron .",
     "package": "electron-packager . TextSummarizer --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/logo.jpg --win32metadata.CompanyName=Vinayak"
   },
-  "author": "Vinayak",
+  "author": "Nida Iram",
   "license": "MIT",
   "dependencies": {
     "docx": "^8.3.0",
