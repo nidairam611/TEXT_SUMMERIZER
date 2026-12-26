@@ -191,4 +191,5 @@ This project is licensed under the MIT License.
 
 ## Repository
 
-[TEXT_SUMMERIZER](https://github.com/Vinayakgouda652005/TEXT_SUMMERIZER)
+
+[Nida Iram - TEXT_SUMMERIZER](https://github.com/nidairam611/TEXT_SUMMERIZER)
