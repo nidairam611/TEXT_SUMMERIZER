@@ -126,7 +126,7 @@ Contains the styling and layout of the application.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Vinayakgouda652005/TEXT_SUMMERIZER.git
+git clone https://github.com/nidairam611/TEXT_SUMMERIZER.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -184,10 +184,6 @@ The packaged application will be generated in the `dist` directory.
 
 B.Tech Computer Science and Engineering
 Presidency University, Bengaluru
-
-## License
-
-This project is licensed under the MIT License.
 
 ## Repository
 
